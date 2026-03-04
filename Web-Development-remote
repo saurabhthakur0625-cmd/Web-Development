@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>span</title>
+</head>
+<body>
+    <table border="blue">
+        <caption>TEST TABLE</caption>
+        
+   <tr>
+    <td rowspan="2"></td>
+    <td colspan="2">avg</td>
+    <td rowspan="2">redeyes</td>
+   </tr>
+   <tr>
+    <td>height</td>
+    <td>weight</td>
+   </tr
+    <tr>
+    <td>males</td>
+    <td>1.9</td>
+    <td>40%</td>
+     <td>00.5</td>
+    </tr>
+   <tr>
+    <td>females</td>
+    <td>1.7</td>
+    <td>43%</td>
+     <td>00.9</td>
+    </tr>
+    </table>
+</body>
+</html>
